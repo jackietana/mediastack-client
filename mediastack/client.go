@@ -12,7 +12,7 @@ import (
 	"time"
 )
 
-const apiKey = "707ab7af0e3c28fc713393dd51016694"
+const apiKey = ""
 
 type Client struct {
 	client *http.Client
